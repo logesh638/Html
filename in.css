@@ -1,0 +1,11 @@
+<style>
+    .one {
+       background-color: aqua; color: red;
+    }
+    #two {
+        font-size: 20px;
+    }
+<divclass="one"></div>
+<div id="two"></div>
+<h1>Hello World</h1>
+<p>This is a sample paragraph.</p>
