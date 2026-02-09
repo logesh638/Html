@@ -1,0 +1,46 @@
+<style>
+    div{
+        background-color: aqua;
+        width: 120px;
+        height: 120px;
+        transition-duration: 9s;
+    }
+    .withmax{
+        width: 400px;
+        height: 400px;
+    }
+    </style>
+<div id = "box"></div>
+    <button onclick="change()"> change coller</button>
+    <script>
+        var box =document.getElementById("box");
+        function change(){
+            box.style.backgroundColor="yellow";
+            box.setAttribute("class","withmax");
+        }
+
+    </script>
+    <br>
+    <hr>
+    <input id="input box"onkeyup="show()">
+    <h1 id="result"></h1>
+    <script>
+        var inputbox = document.getElementById("input box");
+        var result = document.getElementById("result");
+        function show()
+        {
+            result.textContent=inputbox.value;
+        }
+    </script>
+    <hr><br>
+    <button onclick="update()">add</button>
+    <div id="result"></div>
+    <script>
+        var div=document.getElementById("result");
+        function update()
+        {
+            var listitem=document.createElement("h1");
+            listitem.textContent="new item added";
+            div.append(listitem);
+        }
+</script>
